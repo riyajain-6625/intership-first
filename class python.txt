@@ -1,0 +1,21 @@
+class - blueprint of how an object would be
+object - entities that can be made from that blueprint
+class properties:
+  - method() = what that entity can do
+  - properties = what that entity has
+
+Example:
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+
+p1 = Person("alice", 30)
+print(p1)
+
+Explanation:
+self.name and self.age are the attributes that a class can have, and p1 is the object created from the class.
+
+__init__ function is the constructor that will be called when the object is created.
+
+self is a pointer that refers to the current object instance.
